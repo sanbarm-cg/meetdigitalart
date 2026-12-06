@@ -54,3 +54,17 @@
 @media(max-width:360px) {
  .sequence-autoplay-footer .sequence-scroll-cue { font-size:.48rem; }
 }
+
+/* Narrow-screen image-frame intro: exactly the existing mobile art crop. */
+.sequence-autoplay .sequence-art canvas.sequence-mobile-intro[hidden] { display:none; }
+@media(max-width:800px) {
+ .sequence-autoplay .sequence-art canvas.sequence-mobile-intro {
+  position:absolute; inset:auto; left:50%; top:0; width:auto; height:100%;
+  display:block; max-width:none; transform:translateX(-72%);
+ }
+ .sequence-autoplay-controls button {
+  min-height:44px; font-size:.75rem; padding:.4rem .55rem;
+  border:1px solid #53555D; border-radius:3px;
+ }
+ .sequence-autoplay-controls button[hidden] { display:none; }
+}
