@@ -1,0 +1,61 @@
+/* Compact program overview. A native details/summary list keeps every
+   existing project example, production pipeline and Korean explanation. */
+#programs.program-accordion .program-intro { max-width:43rem; margin-bottom:1.7rem; }
+#programs.program-accordion .program-goal-guide { margin:0; border-bottom:1px solid var(--line); padding-bottom:.9rem; }
+#programs.program-accordion .program-goal-summary {
+ display:flex; justify-content:space-between; align-items:center; gap:1rem;
+ list-style:none; color:var(--muted); font-size:.91rem; line-height:1.65;
+}
+#programs .program-goal-summary::-webkit-details-marker,
+#programs .program-row::-webkit-details-marker { display:none; }
+#programs .program-goal-label { color:var(--yellow); font-size:.65rem; font-weight:750; letter-spacing:.12em; margin-right:.85rem; }
+#programs .goal-dot { color:var(--yellow); padding:0 .3rem; }
+#programs .program-goal-plus { color:var(--yellow); font-size:1.25rem; flex:none; padding-right:.3rem; }
+#programs .program-goal-guide[open] .program-goal-plus { transform:rotate(45deg); }
+#programs .program-goal-guide .goal-sequence { margin:1rem 0 1.5rem; }
+#programs.program-accordion .course-paths { margin:2.6rem 0 0; padding:0; border:0; }
+#programs.program-accordion .course-heading { color:var(--text); margin-bottom:.45rem; font-size:clamp(1.35rem,2.6vw,2.05rem); }
+#programs .program-list-hint { margin:0 0 1.65rem; font-size:.91rem; color:var(--muted); }
+#programs .program-list > .program-details { margin:0; border-top:1px solid var(--line); }
+#programs .program-list > .program-details:last-child { border-bottom:1px solid var(--line); }
+#programs .program-row {
+ display:grid; grid-template-columns:2.3rem minmax(0,1fr) 2rem; align-items:center;
+ gap:clamp(.8rem,2vw,1.5rem); padding:1.45rem .3rem; margin:0;
+ list-style:none; cursor:pointer; border-radius:2px;
+}
+#programs .program-row-copy { display:grid; grid-template-columns:minmax(11rem,1fr) minmax(0,1.25fr); align-items:center; gap:1.5rem; min-width:0; }
+#programs .program-number { color:var(--yellow); font-weight:700; font-size:.75rem; letter-spacing:.12em; }
+#programs .program-name { color:var(--text); font-size:clamp(1.15rem,2vw,1.65rem); font-weight:700; line-height:1.2; letter-spacing:-.015em; }
+#programs .program-blurb { color:var(--muted); font-size:.92rem; line-height:1.5; }
+#programs .program-expand {
+ width:1.85rem; height:1.85rem; border:1px solid var(--line); color:var(--yellow);
+ border-radius:50%; display:grid; place-items:center; font-family:Arial,sans-serif;
+ font-size:1.35rem; line-height:1;
+}
+#programs .program-expand::before { content:"+"; }
+#programs .program-details[open] > .program-row .program-expand::before { content:"−"; }
+#programs .program-details[open] > .program-row .program-name { color:var(--yellow); }
+#programs .program-details[open] > .program-row { margin-bottom:0; border-bottom:1px solid var(--line); }
+#programs .program-row:focus-visible, #programs .program-goal-summary:focus-visible { outline:2px solid var(--yellow); outline-offset:3px; }
+@media(hover:hover) {
+ #programs .program-row:hover .program-name { color:var(--yellow); }
+ #programs .program-row:hover .program-expand { border-color:var(--yellow); }
+}
+#programs .program-detail-content { padding:0 .3rem 1.5rem; }
+#programs .program-detail-content .course-panel { border:0; padding:clamp(1.6rem,3.7vw,3rem) 0 0; }
+#programs .program-detail-content .course-story > .eyebrow { display:none; }
+#programs .program-detail-content .course-story > h4 { font-size:1.35rem; color:var(--yellow); }
+#programs .program-foundations .program-detail-content > div { border-top:0 !important; margin-top:0 !important; padding-top:1.4rem !important; }
+@media(max-width:700px) {
+ #programs.program-accordion .program-intro { margin-bottom:1.3rem; }
+ #programs .program-goal-summary { font-size:.82rem; }
+ #programs .program-goal-label { display:block; margin:0 0 .25rem; }
+ #programs.program-accordion .course-paths { margin-top:2rem; }
+ #programs .program-row { grid-template-columns:1.5rem minmax(0,1fr) 1.9rem; align-items:start; gap:.65rem; padding:1.05rem .1rem; }
+ #programs .program-number { padding-top:.25rem; }
+ #programs .program-row-copy { display:flex; flex-direction:column; align-items:flex-start; gap:.35rem; }
+ #programs .program-name { font-size:1.12rem; }
+ #programs .program-blurb { font-size:.84rem; }
+ #programs .program-detail-content { padding:0 .1rem 1.3rem; }
+ #programs .program-expand { margin-top:.08rem; }
+}
